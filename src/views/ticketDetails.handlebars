@@ -1,0 +1,23 @@
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                    <h4 class="mb-0">🎟️ Detalles del Ticket</h4>
+                </div>
+                <div class="card-body">
+                    <p><strong>Código:</strong> {{ticket.code}}</p>
+                    <p><strong>Monto total:</strong> ${{ticket.amount}}</p>
+                    <p><strong>Comprador:</strong> {{ticket.purchaser}}</p>
+                    <p><strong>Fecha:</strong> {{ticket.purchase_datetime}}</p>
+                </div>
+                <div class="card-footer text-end">
+                    <a href="/products" class="btn btn-secondary">Volver al catálogo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
